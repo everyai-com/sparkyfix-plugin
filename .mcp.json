@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sparkyfix": {
+      "type": "http",
+      "url": "https://sparky-fix.magicteams.ai/mcp"
+    }
+  }
+}

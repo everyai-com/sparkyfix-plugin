@@ -1,0 +1,14 @@
+{
+  "name": "sparkyfix",
+  "description": "SparkyFix: Plan a home electrical fix.",
+  "owner": {
+    "name": "Magicteams AI"
+  },
+  "plugins": [
+    {
+      "name": "sparkyfix",
+      "source": "./",
+      "description": "Plan a home electrical fix: triage electrical issue, estimate electrician cost, compare electrician quotes, permit check, power outage checklist, draft electrician request."
+    }
+  ]
+}

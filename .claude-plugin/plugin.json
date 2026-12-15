@@ -1,0 +1,32 @@
+{
+  "name": "sparkyfix",
+  "version": "1.0.0",
+  "description": "Plan a home electrical fix: triage electrical issue, estimate electrician cost, compare electrician quotes, permit check, power outage checklist, draft electrician request.",
+  "author": {
+    "name": "Magicteams AI"
+  },
+  "homepage": "https://sparky-fix.magicteams.ai/",
+  "repository": "https://github.com/everyai-com/sparkyfix-plugin",
+  "license": "MIT",
+  "keywords": [
+    "check",
+    "checklist",
+    "compare",
+    "cost",
+    "draft",
+    "electrical",
+    "electrician",
+    "estimate",
+    "issue",
+    "outage",
+    "permit",
+    "power",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "displayName": "SparkyFix",
+  "documentationUrl": "https://sparky-fix.magicteams.ai/",
+  "supportUrl": "https://sparky-fix.magicteams.ai/support",
+  "privacyPolicyUrl": "https://sparky-fix.magicteams.ai/privacy",
+  "termsOfServiceUrl": "https://sparky-fix.magicteams.ai/terms"
+}
