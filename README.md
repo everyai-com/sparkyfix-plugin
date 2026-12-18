@@ -4,14 +4,8 @@ Plan a home electrical fix. A Claude plugin by Magicteams AI that connects the S
 
 Tools: Triage electrical issue, Estimate electrician cost, Compare electrician quotes, Permit check, Power outage checklist, Draft electrician request.
 
-- Website: https://sparky-fix.magicteams.ai/
-- Privacy: https://sparky-fix.magicteams.ai/privacy
-- Terms: https://sparky-fix.magicteams.ai/terms
-- Support: https://sparky-fix.magicteams.ai/support
+The website, privacy policy, terms and support page are listed in this plugin's manifest.
 
-Install in Claude Code:
+## Install in Claude Code
 
-```
-/plugin marketplace add everyai-com/sparkyfix-plugin
-/plugin install sparkyfix@sparkyfix
-```
+Add this repository as a plugin marketplace in Claude Code, then install the plugin from it.
